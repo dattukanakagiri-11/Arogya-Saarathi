@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ HEAD
 # Arogya Saarathi
 
 A multilingual healthcare-access prototype for English, Telugu, Tamil, Hindi and Kannada. It provides a simple text/voice interface, limited rule-based symptom capture, a patient-reported summary, and links to healthcare access services.
@@ -35,4 +35,4 @@ Government programme eligibility, local facility availability, and external webs
 =======
 # Arogya-Saarathi
 Multilingual Voice-Based Rural Healthcare Assistant
->>>>>>> b25b97550c0834fe021f0b11bb54594726cc199e
+
