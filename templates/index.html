@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#086b60">
+<title>Arogya Saarathi | Healthcare in Your Language</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='2.0') }}">
+</head>
+<body>
+<header class="navbar">
+ <div class="brand"><div class="logo" aria-hidden="true">✚</div><div><h1>Arogya Saarathi</h1><p>Your Health. Your Language.</p></div></div>
+ <label class="language-label" for="language">Language</label>
+ <select id="language" aria-label="Select language">
+  <option value="en-IN">English</option><option value="te-IN">తెలుగు</option><option value="ta-IN">தமிழ்</option><option value="hi-IN">हिन्दी</option><option value="kn-IN">ಕನ್ನಡ</option>
+ </select>
+</header>
+<main class="container">
+ <section class="welcome"><span class="tag">Healthcare access for everyone</span><h2 id="welcomeTitle">How can we help you today?</h2><p id="welcomeText">Speak or type in your preferred language.</p></section>
+ <section class="assistant" aria-label="Voice and text assistant">
+  <button id="micButton" class="mic-button" type="button" aria-label="Start voice recognition">🎙️</button>
+  <h3 id="voiceStatus" aria-live="polite">Tap the microphone to speak</h3>
+  <p id="voiceDescription">Tell us what you are experiencing</p>
+  <form id="chatForm" class="input-group">
+   <input id="userInput" type="text" maxlength="1000" placeholder="Type your health concern…" autocomplete="off" aria-label="Your health concern" required>
+   <button id="sendButton" type="submit">Send</button>
+  </form>
+  <div class="voice-note">After speaking, review the captured text and press Send. If voice input does not work, you can always type.</div>
+  <div id="chatBox" class="chat-box" aria-live="polite" aria-label="Conversation">
+   <div class="message bot-message">Hello! I am Arogya Saarathi, your healthcare access companion. How can I help?</div>
+  </div>
+  <div class="chat-actions"><button id="speakButton" class="secondary-button" type="button">🔊 Listen to Response</button><button id="clearButton" class="secondary-button" type="button">Clear Chat</button></div>
+ </section>
+ <section class="services"><h2>Healthcare Services</h2><div class="service-grid">
+  <button class="service-card" id="hospitalButton" type="button"><span class="service-icon">🏥</span><h3>Find Hospitals</h3><p>Search nearby hospitals and Primary Health Centres.</p><span class="card-link">Find now →</span></button>
+  <button class="service-card" id="doctorButton" type="button"><span class="service-icon">👨‍⚕️</span><h3>Consult a Doctor</h3><p>Access online consultations through eSanjeevani.</p><span class="card-link">Consult now →</span></button>
+  <button class="service-card" id="schemeButton" type="button"><span class="service-icon">🛡️</span><h3>Government Health Schemes</h3><p>Explore government healthcare programmes.</p><span class="card-link">Explore →</span></button>
+  <button class="service-card emergency-card" id="emergencyButton" type="button"><span class="service-icon">🚑</span><h3>Emergency Help</h3><p>Access emergency contact information.</p><span class="card-link">Get help →</span></button>
+ </div></section>
+ <section class="information"><h3>Designed for accessible healthcare</h3><div class="benefits"><div><span>🗣️</span><p>Native language interaction</p></div><div><span>🤝</span><p>Healthcare service access</p></div><div><span>📱</span><p>Simple voice and text interface</p></div></div></section>
+ <section class="disclaimer"><strong>Important health notice</strong><p>Arogya Saarathi is a healthcare access prototype. It does not diagnose conditions, assess medical risk reliably, or prescribe treatment. Symptom recognition is limited and may miss important information. Do not use it to rule out an emergency or delay care. For an emergency, call 112 or seek immediate local medical help.</p></section>
+</main>
+<footer><p>Arogya Saarathi</p><p>Bridging the gap between people and healthcare.</p></footer>
+<script src="{{ url_for('static', filename='script.js', v='2.0') }}" defer></script>
+</body></html>
