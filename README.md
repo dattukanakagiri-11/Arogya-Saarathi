@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arogya Saarathi
 
 A multilingual healthcare-access prototype for English, Telugu, Tamil, Hindi and Kannada. It provides a simple text/voice interface, limited rule-based symptom capture, a patient-reported summary, and links to healthcare access services.
@@ -31,3 +32,7 @@ For a hosted deployment, use HTTPS so browser microphone and geolocation permiss
 This is a demonstration prototype, not a medical device, diagnostic system, or clinically validated triage tool. Phrase matching is limited and may miss symptoms, misunderstand negation, dialects, spelling variations, or speech-recognition errors. An emergency warning match is not comprehensive, and no match does not mean a person is safe. Do not use the app to rule out emergencies or delay care. For urgent or life-threatening symptoms, seek immediate local medical assistance; in India call 112. The app does not prescribe medicines or treatment.
 
 Government programme eligibility, local facility availability, and external website availability must be verified with the relevant official service.
+=======
+# Arogya-Saarathi
+Multilingual Voice-Based Rural Healthcare Assistant
+>>>>>>> b25b97550c0834fe021f0b11bb54594726cc199e
